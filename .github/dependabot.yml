@@ -7,6 +7,10 @@ updates:
     groups:
       golang-x:
         patterns: ["golang.org/x/*"]
+      aws-sdk:
+        patterns: ["github.com/aws/*"]
+      k8s:
+        patterns: ["k8s.io/*", "sigs.k8s.io/*"]
   - package-ecosystem: docker
     directory: /
     schedule:
